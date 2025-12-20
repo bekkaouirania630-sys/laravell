@@ -10,6 +10,13 @@
             <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900">
                     {{ __("You're logged in!") }}
+
+                    <!-- Lien vers les articles -->
+                    <div class="mt-4">
+                        <a href="{{ route('articles.index') }}" class="text-blue-500 underline">
+                            Mes Articles
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
